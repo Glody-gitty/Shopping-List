@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: fantasy;
+}
+
+h1 {
+  text-align: center;
+  width: 100vw;
+  background-color: #000000;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+p {
+  text-align: center;
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(to right, black, purple, black);
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.done {
+  text-decoration: line-through;
+}
